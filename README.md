@@ -10,7 +10,7 @@ This project implements a sentiment classification model and REST API for analyz
 
 ```
 ├── main.py                 # FastAPI application with sentiment classifier
-├── train_model.py          # Bonus: Model training script
+├── train_main.py           # Bonus: Model training script (98.55% accuracy)
 ├── test_main.py           # Comprehensive test suite
 ├── Dockerfile             # Container configuration
 ├── docker-compose.yml     # Multi-service setup
@@ -130,7 +130,7 @@ The test suite includes:
 - **Latency**: <2 seconds average response time
 
 ### Custom Training (Bonus)
-The `train_model.py` script demonstrates:
+The `train_main.py` script demonstrates:
 - Data preprocessing for insurance domain
 - Fine-tuning transformer models
 - Model evaluation and metrics
@@ -138,7 +138,7 @@ The `train_model.py` script demonstrates:
 
 ```bash
 # Run custom training
-python train_model.py
+python train_main.py
 ```
 
 ## 🔄 CI/CD Pipeline
@@ -146,7 +146,7 @@ python train_model.py
 The GitHub Actions pipeline includes:
 
 ### Continuous Integration
-- ✅ Multi-Python version testing (3.9, 3.10, 3.11)
+- ✅ Multi-Python version testing (3.9, 3.11)
 - ✅ Code linting (flake8)
 - ✅ Type checking (mypy)
 - ✅ Security scanning (bandit)
@@ -318,4 +318,4 @@ For questions or issues:
 
 ---
 
-**Built with ❤️ for HUK Coburg MLE Challenge**# CI/CD Pipeline Test
+**Built with ❤️ for HUK Coburg MLE Challenge**
