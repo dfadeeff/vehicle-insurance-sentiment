@@ -1,6 +1,6 @@
 # Vehicle Insurance Sentiment Classification API
 
-A complete Machine Learning Engineering solution for sentiment classification of vehicle insurance feedback, built for the HUK Coburg MLE Challenge.
+A complete Machine Learning Engineering solution for sentiment classification of vehicle insurance feedback.
 
 ## 🎯 Challenge Overview
 
@@ -307,7 +307,6 @@ spec:
 
 ## 📄 License
 
-This project is created for the HUK Coburg MLE Challenge.
 
 ## 📞 Support
 
@@ -318,4 +317,4 @@ For questions or issues:
 
 ---
 
-**Built with ❤️ for HUK Coburg MLE Challenge**
+
