@@ -186,4 +186,4 @@ batch_request.json
 *.pth
 *.pt
 *.bin
-*.safetensors
+*.safetensorsCoding_Challenge_MLE.pdf
